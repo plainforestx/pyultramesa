@@ -10,12 +10,6 @@ void gcd_triple() {
     (void)g;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void arithmetic_sum() {
     int first = 3, diff = 4, count = 9;
     int last = first + diff * (count - 1);
@@ -65,21 +59,18 @@ void char_frequency() {
 }
 
 extern "C" int silver_delta();
-extern "C" void silver_thicket();
-extern "C" void verdant_delta();
-extern "C" void noble_fjord();
+extern "C" void misty_ripple();
+extern "C" void serene_boulder();
 
 int main() {
     gcd_triple();
-    count_down();
     arithmetic_sum();
     mod_cycle();
     swap_values();
     count_multiples();
     divisor_count();
     char_frequency();
-    silver_thicket();
-    verdant_delta();
-    noble_fjord();
+    misty_ripple();
+    serene_boulder();
     return silver_delta();
 }
