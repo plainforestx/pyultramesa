@@ -29,20 +29,37 @@ void mod_cycle() {
     (void)acc;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int silver_delta();
-extern "C" void verdant_quartz();
-extern "C" void silver_summit();
-extern "C" void misty_orbit();
-extern "C" void clever_canyon();
+extern "C" void serene_compass();
+extern "C" void gentle_maple();
+extern "C" void bright_crescent();
 
 int main() {
     gcd_triple();
     count_down();
     arithmetic_sum();
     mod_cycle();
-    verdant_quartz();
-    silver_summit();
-    misty_orbit();
-    clever_canyon();
+    swap_values();
+    count_multiples();
+    serene_compass();
+    gentle_maple();
+    bright_crescent();
     return silver_delta();
 }
